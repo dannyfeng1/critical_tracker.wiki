@@ -4,10 +4,10 @@ Welcome to the PivotalTrackerClone (name subject to change) wiki!
 
 [PivotalTrackerClone]() (link when hosted)
 
-[MVP List](mvp-list)
-[Schema](schema)
-[Routes](routes)
-[Sample State](sample-state)
-[Component Hierarchy](component-hierarchy)
-[Wireframes](wireframes)
++ [MVP List](mvp-list)
++ [Schema](schema)
++ [Routes](routes)
++ [Sample State](sample-state)
++ [Component Hierarchy](component-hierarchy)
++ [Wireframes](wireframes)
 
