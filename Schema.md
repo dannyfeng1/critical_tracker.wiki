@@ -1,1 +1,49 @@
-Schema
+# Schema
+
+## users 
+| **column name**   | **data type** | **details**               |
+|-------------------|---------------|---------------------------|
+| `id`              | integer       | not null, primary key     |
+| `email`           | string        | not null, indexed, unique |
+| `password_digest` | string        | not null                  |
+| `name`            | string        |                           |
+| `session_token`   | string        | not null, indexed, unique |
+| `created_at`      | datetime      | not null                  |
+| `updated_at`      | datetime      | not null                  |
+
+**Associations**
+* has_many :projects
+* has_many :stories_created
+* has_many :stories_followed
+
+## Projects
+| **column name**     | **data type** | **details**           |
+|---------------------|---------------|-----------------------|
+| `id`                | integer       | not null, primary key |
+| `title`             | string        | not null              |
+| `description`       | string        |                       |
+| `project_owner_id`  | integer       | not null              |
+| `velocity`          | integer       | not null              |
+| `velocity_strategy` | integer       | not null              |
+| `created_at`        | datetime      | not null              |
+| `update_at`         | datetime      | not null              |
+
+**Associations**
+* belongs_to :project_owner
+* has_many :stories
+
+## Stories 
+| **column name**  | **data type** | **details**           |
+|------------------|---------------|-----------------------|
+| `id`             | integer       | not null, primary key |
+| `title`          | string        | not null              |
+| `description`    | string        |                       |
+| `story_state`    | string        |                       |
+| `story_owner_id` | integer       | not null              |
+| `project_id`     | integer       | not null              |
+| `created_at`     | datetime      | not null              |
+| `update_at`      | datetime      | not null              |
+
+**Associations**
+* belongs_to :project 
+* belongs_to :story_owner
