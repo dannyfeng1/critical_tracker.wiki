@@ -47,3 +47,17 @@
 **Associations**
 * belongs_to :project 
 * belongs_to :story_owner
+
+## Project and Users 
+| **column name**  | **data type** | **details**           |
+|------------------|---------------|-----------------------|
+| `id`             | integer       | not null, primary key |
+| `user_id`        | integer       | not null, indexed     |
+| `project_id`     | integer       | not null, indexed     |
+
+## Stories and Users Following
+| **column name**  | **data type** | **details**           |
+|------------------|---------------|-----------------------|
+| `id`             | integer       | not null, primary key |
+| `user_id`        | integer       | not null, indexed     |
+| `story_id`       | integer       | not null, indexed     |
