@@ -39,6 +39,7 @@
 | `title`          | string        | not null              |
 | `description`    | string        |                       |
 | `story_state`    | string        |                       |
+| `story_type`     | string        |                       |
 | `story_owner_id` | integer       | not null              |
 | `project_id`     | integer       | not null              |
 | `created_at`     | datetime      | not null              |
