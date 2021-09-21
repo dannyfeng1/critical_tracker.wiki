@@ -25,6 +25,9 @@ While signed out, the page will render the following:
   * `App`
     * `SignUp`
     * `LogIn`
+
+***
+
 Once signed in, the page will render:
 * `Dashboard`
 * `CreateProject`
