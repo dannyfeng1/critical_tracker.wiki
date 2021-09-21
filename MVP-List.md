@@ -1,4 +1,3 @@
-# MVP List
 This Pivotal Tracker clone is an intuitive project management application. The program assists development teams plan, manage, and monitor the progress of a project as it goes through its development. 
 
 ## Hosting on Heroku
