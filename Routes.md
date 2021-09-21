@@ -34,10 +34,13 @@ The following will render once a project has been selected or created:
 * `projects/:projectId`
   * `Sidebar`
   * `CurrentTasks`
+    * `StoriesIndexCurrent`
   * `BackLog`
+    * `StoriesIndexBacklog`
   * `Icebox`
+    * `StoriesIndexIced`
 Within the CurrentTasks, Backlog, and Icebox containers, these will render based on user input:
-`projects/:projectId/stories/:id`
+* `projects/:projectId/stories/:id`
   * `StoryShow`
 `projects/:projectId/stories/:id/new`
   * `StoryForm`
