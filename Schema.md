@@ -38,6 +38,7 @@
 | `id`             | integer       | not null, primary key |
 | `title`          | string        | not null              |
 | `description`    | string        |                       |
+| `points`         | integer       |                       |
 | `story_state`    | string        |                       |
 | `story_type`     | string        |                       |
 | `story_owner_id` | integer       | not null              |
