@@ -1,4 +1,4 @@
-Welcome to the Critical Tracker (name subject to change) wiki!
+Welcome to the Critical Tracker wiki!
 
 # Critical Tracker 
 
