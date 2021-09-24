@@ -2,7 +2,7 @@ Welcome to the PivotalTrackerClone (name subject to change) wiki!
 
 # PivotalTrackerClone Proposal
 
-[PivotalTrackerClone]() (link when hosted)
+[PivotalTrackerClone](https://critical-tracker.herokuapp.com/)
 
 + [MVP List](mvp-list)
 + [Schema](schema)
