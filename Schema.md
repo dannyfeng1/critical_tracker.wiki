@@ -1,6 +1,6 @@
 # Schema
 
-## users 
+## `users`
 | **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | integer       | not null, primary key     |
@@ -16,7 +16,7 @@
 * has_many :stories_created
 * has_many :stories_followed
 
-## Projects
+## `projects`
 | **column name**     | **data type** | **details**           |
 |---------------------|---------------|-----------------------|
 | `id`                | integer       | not null, primary key |
@@ -32,7 +32,7 @@
 * belongs_to :project_owner
 * has_many :stories
 
-## Stories 
+## `stories`
 | **column name**  | **data type** | **details**           |
 |------------------|---------------|-----------------------|
 | `id`             | integer       | not null, primary key |
@@ -50,14 +50,14 @@
 * belongs_to :project 
 * belongs_to :story_owner
 
-## Project and Users 
+## `project_users_joins` 
 | **column name**  | **data type** | **details**           |
 |------------------|---------------|-----------------------|
 | `id`             | integer       | not null, primary key |
 | `user_id`        | integer       | not null, indexed     |
 | `project_id`     | integer       | not null, indexed     |
 
-## Stories and Users Following
+## `stories_users_following_joins`
 | **column name**  | **data type** | **details**           |
 |------------------|---------------|-----------------------|
 | `id`             | integer       | not null, primary key |
