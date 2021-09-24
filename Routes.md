@@ -51,6 +51,6 @@ Within the CurrentTasks, Backlog, and Icebox containers, these will render based
 * `projects/:projectId/stories/:id`
   * `StoryShow`
 `projects/:projectId/stories/:id/new`
-  * `StoryForm`
+  * `StoryFormCreate`
 `projects/:projectId/stories/:id/edit`
-  * `StoryForm`
+  * `StoryFormUpdate`
