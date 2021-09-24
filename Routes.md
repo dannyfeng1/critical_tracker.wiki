@@ -50,7 +50,7 @@ The following will render once a project has been selected or created:
 Within the CurrentTasks, Backlog, and Icebox containers, these will render based on user input:  
 * `projects/:projectId/stories/:id`
   * `StoryShow`
-`projects/:projectId/stories/:id/new`
+* `projects/:projectId/stories/:id/new`
   * `StoryFormCreate`
-`projects/:projectId/stories/:id/edit`
+* `projects/:projectId/stories/:id/edit`
   * `StoryFormUpdate`
