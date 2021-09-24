@@ -1,8 +1,8 @@
-Welcome to the PivotalTrackerClone (name subject to change) wiki!
+Welcome to the Critical Tracker (name subject to change) wiki!
 
-# PivotalTrackerClone Proposal
+# Critical Tracker 
 
-[PivotalTrackerClone](https://critical-tracker.herokuapp.com/)
+[Critical Tracker](https://critical-tracker.herokuapp.com/)
 
 + [MVP List](mvp-list)
 + [Schema](schema)
