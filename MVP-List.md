@@ -10,7 +10,7 @@ This Pivotal Tracker clone is an intuitive project management application. The p
 ## Projects/Project Page (9/27/2021 - 9/28/2021)
 * Users can create a new project.
 * Users can edit and modify the details of a project.
-* Users can view their stories in Backlog, Current and an Icebox containers.
+* Users can view their stories in Backlog, Current and Icebox containers.
 
 ## Stories (9/29/2021 - 10/1/2021)
 * User can create stories and add owners to stories.
