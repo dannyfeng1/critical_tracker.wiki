@@ -49,7 +49,7 @@
 * belongs_to :project 
 * belongs_to :story_owner
 
-## `project_users_joins` 
+## `project_teams` 
 | **column name**  | **data type** | **details**           |
 |------------------|---------------|-----------------------|
 | `id`             | integer       | not null, primary key |
