@@ -25,7 +25,7 @@
 | `description`       | string        |                       |
 | `project_owner_id`  | integer       | not null              |
 | `velocity`          | integer       | not null              |
-| `velocity_strategy` | integer       | not null              |
+| `velocity_strategy` | integer       |                       |
 | `created_at`        | datetime      | not null              |
 | `update_at`         | datetime      | not null              |
 
