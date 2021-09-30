@@ -15,7 +15,7 @@
 **Associations**
 * has_many :projects
 * has_many :stories_created
-* has_many :stories_followed
+* has_many :stories_assigned
 
 ## `projects`
 | **column name**     | **data type** | **details**           |
@@ -38,16 +38,18 @@
 | `title`          | string        | not null              |
 | `description`    | string        |                       |
 | `points`         | integer       |                       |
-| `story_state`    | string        |                       |
-| `story_type`     | string        |                       |
+| `story_state`    | string        | not null              |
+| `story_type`     | string        | not null              |
 | `story_owner_id` | integer       | not null              |
 | `project_id`     | integer       | not null              |
+| `assignee_id`    | integer       |                       |
 | `created_at`     | datetime      | not null              |
-| `update_at`      | datetime      | not null              |
+| `updated_at`     | datetime      | not null              |
 
 **Associations**
 * belongs_to :project 
 * belongs_to :story_owner
+* belongs_to :assigned_user
 
 ## `project_teams` 
 | **column name**  | **data type** | **details**           |
