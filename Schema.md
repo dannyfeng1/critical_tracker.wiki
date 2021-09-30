@@ -39,6 +39,7 @@
 | `description`    | string        |                       |
 | `points`         | integer       |                       |
 | `story_state`    | string        | not null              |
+| `priority`       | boolean       | not null              |
 | `story_type`     | string        | not null              |
 | `story_owner_id` | integer       | not null              |
 | `project_id`     | integer       | not null              |
