@@ -13,7 +13,7 @@ This Pivotal Tracker clone is an intuitive project management application. The p
 * Users can view their stories in Backlog, Current and Icebox containers.
 
 ## Stories (9/29/2021 - 10/1/2021)
-* User can create stories and add owners to stories.
+* User can create stories and assign team members to story tasks.
 * User can add tags (features, bugs, chore, release) and a state (started, finished accepted, un-started) to their story.
 * (Bonus): Users can add a blocker to their story, indicating another story/activity is necessary to be resolved before completion of this story.
 
